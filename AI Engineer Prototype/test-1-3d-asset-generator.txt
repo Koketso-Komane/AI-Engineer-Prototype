@@ -1,6 +1,0 @@
-test-1-3d-asset-generator
-index.html
-styles.css
-main.js
-ai.js
-assets/
